@@ -50,7 +50,7 @@ def init_session(alias_or_username: str):
     """Initialize session using SF CLI credentials."""
     global _session, _connect_api, _current_org
 
-    from sf_cli_auth import SFCLIAuth
+    from clients.auth import SFCLIAuth
     from clients import ConnectAPIClient
 
     _session = SFCLISession(SFCLIAuth(), alias_or_username)

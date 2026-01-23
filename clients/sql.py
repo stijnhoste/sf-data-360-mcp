@@ -175,7 +175,7 @@ if __name__ == "__main__":
     logger.setLevel(logging.DEBUG)
 
     # Use SF CLI authentication
-    from sf_cli_auth import SFCLIAuth
+    from .auth import SFCLIAuth
     import os
 
     class SimpleSFCLISession:

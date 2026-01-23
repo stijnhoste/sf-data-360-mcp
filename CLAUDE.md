@@ -51,13 +51,13 @@ server.py                      # Thin entry point - imports tools package and ru
 │   ├── ml.py                  # ML models, Document AI, semantic search
 │   ├── admin.py               # Admin, limits, data actions, network routes
 │   └── profile.py             # Profile query tools
-├── clients/                   # API client implementations
-│   ├── __init__.py            # Package init
-│   ├── base.py                # Base HTTP client with request handling
-│   ├── client.py              # Full ConnectAPIClient with all API methods
-│   └── sql.py                 # SQL query client (run_query)
-├── sf_cli_auth.py             # SF CLI org discovery and authentication
-└── query_validation.py        # SQL validation with sqlparse
+└── clients/                   # API client implementations
+    ├── __init__.py            # Package init and exports
+    ├── base.py                # Base HTTP client with request handling
+    ├── client.py              # Full ConnectAPIClient with all API methods
+    ├── sql.py                 # SQL query client (run_query)
+    ├── auth.py                # SF CLI org discovery and authentication
+    └── validation.py          # SQL validation with sqlparse
 ```
 
 ### API Architecture
@@ -99,7 +99,7 @@ See `api-reference/API_REFERENCE.md` for detailed endpoint documentation.
 
 ### Key Flows
 
-**Authentication (sf_cli_auth.py)**:
+**Authentication (clients/auth.py)**:
 - Uses SF CLI's secure token storage (`sf org display`)
 - No client secrets or Connected App setup required
 - Multi-org support via `list_orgs()`, `set_target_org(alias)`
@@ -437,8 +437,8 @@ Requires approval:
 | `tools/base.py` | Shared mcp instance, session management |
 | `clients/` | API client implementations |
 | `clients/client.py` | Full ConnectAPIClient with all API methods |
-| `sf_cli_auth.py` | SF CLI org discovery and authentication |
 | `clients/sql.py` | SQL query client (run_query) |
-| `query_validation.py` | SQL validation with sqlparse |
+| `clients/auth.py` | SF CLI org discovery and authentication |
+| `clients/validation.py` | SQL validation with sqlparse |
 | `requirements.txt` | Python dependencies |
 | `api-reference/API_REFERENCE.md` | Consolidated API endpoint reference |

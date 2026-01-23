@@ -5,7 +5,7 @@ from typing import Optional
 from pydantic import Field
 
 from clients import run_query
-from query_validation import validate_sql_syntax, validate_query_with_metadata, format_query
+from clients.validation import validate_sql_syntax, validate_query_with_metadata, format_query
 
 from .base import (
     mcp, ensure_session, get_session, get_connect_api,

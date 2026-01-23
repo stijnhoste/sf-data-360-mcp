@@ -2,7 +2,7 @@
 Org management tools - list, select, and manage Salesforce orgs.
 """
 from pydantic import Field
-from sf_cli_auth import sf_cli
+from clients.auth import sf_cli
 
 from .base import mcp, init_session, get_current_org
 
