@@ -1,31 +1,20 @@
 # SF Data 360 MCP Server
 
-> MCP server for Salesforce Data Cloud with **204 tools**, SF CLI authentication, and full Connect API coverage.
+An MCP server that lets AI agents and engineers inspect, query, and operate Salesforce Data 360 through authenticated, bounded workflows.
 
-A comprehensive Data Cloud integration for AI assistants like Cursor and Claude Code.
+It turns a large enterprise API surface into repeatable operator actions: discover schemas, validate queries, inspect identity and segmentation configuration, manage activations and pipelines, and troubleshoot live environments without building a Connected App.
 
-## Features
+## Why it exists
 
-| Feature | Description |
-|---------|-------------|
-| **204 Tools** | Full Connect API coverage |
-| **SF CLI Auth** | No Connected App setup required |
-| **Zero Config** | Just `sf org login web` |
-| **Multi-Org** | Switch between orgs at runtime |
+Enterprise data work is rarely one API call. Operators need to select the right org, understand the data model, validate inputs, keep outputs manageable, and preserve a clear boundary around consequential changes. This server packages those steps as agent-ready tools using existing Salesforce CLI authentication.
 
-## Key Capabilities
+## What it enables
 
-- **SQL Queries** - Execute PostgreSQL-dialect SQL against Data Cloud
-- **Schema Discovery** - List tables, describe columns, explore metadata
-- **Segments & Activations** - Full CRUD for audience segments and activations
-- **Data Pipelines** - Manage data streams, transforms, and connections
-- **Calculated Insights** - Create and query pre-aggregated metrics
-- **Data Graphs** - Create and traverse unified customer profiles
-- **AI & ML** - ML models, Document AI, and semantic search
-- **Identity Resolution** - Manage rulesets and lookup unified IDs
-- **Data Actions** - Event-driven automation and webhooks
-- **Data Clean Rooms** - Manage collaborations, providers, and specifications
-- **Admin & Monitoring** - API limits, network routes, deployment status
+- **Grounded discovery** — Inspect schemas, relationships, metadata, and sample data before acting.
+- **Repeatable operations** — Use consistent workflows across ingestion, harmonization, identity, segmentation, activation, AI/ML, and administration.
+- **Multi-org delivery** — Switch explicitly between authenticated environments.
+- **Safer agent use** — Apply bounded outputs, validation, transient-failure retries, and explicit target-org selection.
+- **Full lifecycle coverage** — Operate the broader Connect API lifecycle without making command counts the product story.
 
 ## Quick Start
 
@@ -118,7 +107,7 @@ This MCP server uses the **Connect API** exclusively (works with SF CLI auth) an
 
 > **Note:** Some complex resources may still require Metadata API or Setup UI for initial creation, but ongoing management is fully supported.
 
-## Available Tools (204 total)
+## Tool reference
 
 ### Org Management (3)
 | Tool | Description |
